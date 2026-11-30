@@ -1,293 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:12:07.042838+00:00",
+  "updated_at": "2026-11-30T02:23:16.381632+00:00",
   "fixtures_by_date": {
-    "2026-11-29": [
-      {
-        "id": 1647135,
-        "league": "Division di Honor",
-        "time": "00:30 UTC",
-        "home": "Britannia",
-        "away": "Estrella",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Britannia 2-1 Estrella",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Double chance : Britannia or draw and +1.5 goals"
-        }
-      },
-      {
-        "id": 1639065,
-        "league": "National League - National",
-        "time": "03:00 UTC",
-        "home": "Birkenhead United",
-        "away": "Miramar",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Birkenhead United 2-1 Miramar",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Miramar"
-        }
-      },
-      {
-        "id": 1647629,
-        "league": "Friendlies Women",
-        "time": "03:00 UTC",
-        "home": "New Zealand W",
-        "away": "Philippines W",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "New Zealand W 2-1 Philippines W",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Philippines W and -3.5 goals"
-        }
-      },
-      {
-        "id": 1650223,
-        "league": "Liga de Expansi\u00f3n MX",
-        "time": "03:00 UTC",
-        "home": "CA La Paz",
-        "away": "Monarcas",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "CA La Paz 2-1 Monarcas",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Monarcas"
-        }
-      },
-      {
-        "id": 1651507,
-        "league": "Liga MX",
-        "time": "03:10 UTC",
-        "home": "Club America",
-        "away": "Monterrey",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Club America 2-1 Monterrey",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Club America or draw"
-        }
-      },
-      {
-        "id": 1649504,
-        "league": "Major League Soccer",
-        "time": "03:30 UTC",
-        "home": "Portland Timbers",
-        "away": "FC Dallas",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Portland Timbers 2-1 FC Dallas",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or FC Dallas"
-        }
-      },
-      {
-        "id": 1555835,
-        "league": "J3 League",
-        "time": "04:00 UTC",
-        "home": "Roasso Kumamoto",
-        "away": "Osaka",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Roasso Kumamoto 2-1 Osaka",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Osaka"
-        }
-      },
-      {
-        "id": 1606787,
-        "league": "J2 League",
-        "time": "04:00 UTC",
-        "home": "Vanraure Hachinohe",
-        "away": "Fujieda MYFC",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Vanraure Hachinohe 2-1 Fujieda MYFC",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Fujieda MYFC"
-        }
-      },
-      {
-        "id": 1641091,
-        "league": "Friendlies Women",
-        "time": "04:55 UTC",
-        "home": "Japan W",
-        "away": "Brazil W",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Japan W 2-1 Brazil W",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Japan W or draw"
-        }
-      },
-      {
-        "id": 1605431,
-        "league": "Campeonato de Portugal Prio - Group A",
-        "time": "15:00 UTC",
-        "home": "Brito",
-        "away": "Vinhais",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Brito 2-1 Vinhais",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : Brito and +1.5 goals"
-        }
-      },
-      {
-        "id": 1605436,
-        "league": "Campeonato de Portugal Prio - Group A",
-        "time": "15:00 UTC",
-        "home": "Ponte da Barca",
-        "away": "Celoricense",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Ponte da Barca 2-1 Celoricense",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Celoricense"
-        }
-      },
-      {
-        "id": 1605617,
-        "league": "Campeonato de Portugal Prio - Group B",
-        "time": "15:00 UTC",
-        "home": "Sousense",
-        "away": "Florgrade",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Sousense 2-1 Florgrade",
-          "forebet": "1 (35%)",
-          "pitchPulse": "Double chance : Sousense or draw"
-        }
-      },
-      {
-        "id": 1615565,
-        "league": "Tercera Divisi\u00f3n RFEF - Group 10",
-        "time": "15:00 UTC",
-        "home": "Atl\u00e9tico Onubense",
-        "away": "Tomares",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Atl\u00e9tico Onubense 2-1 Tomares",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Double chance : draw or Tomares"
-        }
-      },
-      {
-        "id": 1617707,
-        "league": "Tercera Divisi\u00f3n RFEF - Group 17",
-        "time": "15:00 UTC",
-        "home": "Almud\u00e9var",
-        "away": "La Almunia",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Almud\u00e9var 2-1 La Almunia",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or La Almunia"
-        }
-      },
-      {
-        "id": 1617708,
-        "league": "Tercera Divisi\u00f3n RFEF - Group 17",
-        "time": "15:00 UTC",
-        "home": "Atl\u00e9tico Monz\u00f3n",
-        "away": "Illueca",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Atl\u00e9tico Monz\u00f3n 2-1 Illueca",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Atl\u00e9tico Monz\u00f3n or draw"
-        }
-      }
-    ],
     "2026-11-30": [
       {
         "id": 1647136,
@@ -345,8 +58,123 @@
           "forebet": "1 (45%)",
           "pitchPulse": "Double chance : Cruz Azul or draw"
         }
+      },
+      {
+        "id": 1650722,
+        "league": "Liga Nusantara",
+        "time": "08:00 UTC",
+        "home": "Pesinga Ngawi",
+        "away": "Persibo",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Pesinga Ngawi 2-1 Persibo",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : Pesinga Ngawi or draw and -3.5 goals"
+        }
+      },
+      {
+        "id": 1637729,
+        "league": "Liga 2",
+        "time": "08:30 UTC",
+        "home": "Persiku Kudus",
+        "away": "PSMS Medan",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Persiku Kudus 2-1 PSMS Medan",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Winner : PSMS Medan"
+        }
+      },
+      {
+        "id": 1650717,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Pasuruan United",
+        "away": "Ngada",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Pasuruan United 2-1 Ngada",
+          "forebet": "1 (35%)",
+          "pitchPulse": "Double chance : Pasuruan United or draw"
+        }
+      },
+      {
+        "id": 1650718,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Pekanbaru",
+        "away": "Batavia",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Pekanbaru 2-1 Batavia",
+          "forebet": "1 (35%)",
+          "pitchPulse": "Combo Double chance : Pekanbaru or draw and +2.5 goals"
+        }
+      },
+      {
+        "id": 1650720,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Persinab Nabire",
+        "away": "Persikutim",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Persinab Nabire 2-1 Persikutim",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Persikutim"
+        }
+      },
+      {
+        "id": 1650721,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Persipani Paniai",
+        "away": "Donggala United",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Persipani Paniai 2-1 Donggala United",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : Persipani Paniai or draw and +1.5 goals"
+        }
       }
     ],
-    "2026-12-01": []
+    "2026-12-01": [],
+    "2026-12-02": []
   }
 }
