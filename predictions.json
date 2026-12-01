@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T02:23:16.381632+00:00",
+  "updated_at": "2026-12-01T03:13:16.981479+00:00",
   "fixtures_by_date": {
-    "2026-11-30": [
+    "2026-12-01": [
       {
-        "id": 1647136,
-        "league": "Division di Honor",
-        "time": "00:00 UTC",
-        "home": "Dakota",
-        "away": "Bubali",
+        "id": 1650867,
+        "league": "Friendlies Women",
+        "time": "07:00 UTC",
+        "home": "Thailand W",
+        "away": "Malawi W",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,93 +16,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Dakota 2-1 Bubali",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Winner : Dakota and +1.5 goals"
-        }
-      },
-      {
-        "id": 1651509,
-        "league": "Liga MX",
-        "time": "01:07 UTC",
-        "home": "Guadalajara Chivas",
-        "away": "CF Pachuca",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Guadalajara Chivas 2-1 CF Pachuca",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or CF Pachuca"
-        }
-      },
-      {
-        "id": 1651508,
-        "league": "Liga MX",
-        "time": "03:00 UTC",
-        "home": "Cruz Azul",
-        "away": "Leon",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Cruz Azul 2-1 Leon",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Cruz Azul or draw"
-        }
-      },
-      {
-        "id": 1650722,
-        "league": "Liga Nusantara",
-        "time": "08:00 UTC",
-        "home": "Pesinga Ngawi",
-        "away": "Persibo",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Pesinga Ngawi 2-1 Persibo",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : Pesinga Ngawi or draw and -3.5 goals"
-        }
-      },
-      {
-        "id": 1637729,
-        "league": "Liga 2",
-        "time": "08:30 UTC",
-        "home": "Persiku Kudus",
-        "away": "PSMS Medan",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Persiku Kudus 2-1 PSMS Medan",
+          "sportsMole": "Thailand W 2-1 Malawi W",
           "forebet": "1 (50%)",
-          "pitchPulse": "Winner : PSMS Medan"
+          "pitchPulse": "Winner : Thailand W"
         }
       },
       {
-        "id": 1650717,
-        "league": "Liga Nusantara",
+        "id": 1635025,
+        "league": "V.League 2",
         "time": "08:30 UTC",
-        "home": "Pasuruan United",
-        "away": "Ngada",
+        "home": "B\u00f3ng \u0111\u00e1 Hu\u1ebf",
+        "away": "Pho Hien",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -111,55 +35,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Pasuruan United 2-1 Ngada",
-          "forebet": "1 (35%)",
-          "pitchPulse": "Double chance : Pasuruan United or draw"
-        }
-      },
-      {
-        "id": 1650718,
-        "league": "Liga Nusantara",
-        "time": "08:30 UTC",
-        "home": "Pekanbaru",
-        "away": "Batavia",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Pekanbaru 2-1 Batavia",
-          "forebet": "1 (35%)",
-          "pitchPulse": "Combo Double chance : Pekanbaru or draw and +2.5 goals"
-        }
-      },
-      {
-        "id": 1650720,
-        "league": "Liga Nusantara",
-        "time": "08:30 UTC",
-        "home": "Persinab Nabire",
-        "away": "Persikutim",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Persinab Nabire 2-1 Persikutim",
+          "sportsMole": "B\u00f3ng \u0111\u00e1 Hu\u1ebf 2-1 Pho Hien",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Persikutim"
+          "pitchPulse": "Double chance : draw or Pho Hien"
         }
       },
       {
-        "id": 1650721,
-        "league": "Liga Nusantara",
+        "id": 1635026,
+        "league": "V.League 2",
         "time": "08:30 UTC",
-        "home": "Persipani Paniai",
-        "away": "Donggala United",
+        "home": "Long An",
+        "away": "Lam Dong",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -168,13 +54,127 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Persipani Paniai 2-1 Donggala United",
+          "sportsMole": "Long An 2-1 Lam Dong",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Combo Double chance : Long An or draw and -3.5 goals"
+        }
+      },
+      {
+        "id": 1640235,
+        "league": "Federation Cup",
+        "time": "08:30 UTC",
+        "home": "Bangladesh Police",
+        "away": "Mohammedan Dhaka",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Bangladesh Police 2-1 Mohammedan Dhaka",
           "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : Persipani Paniai or draw and +1.5 goals"
+          "pitchPulse": "Double chance : draw or Mohammedan Dhaka"
+        }
+      },
+      {
+        "id": 1640236,
+        "league": "Federation Cup",
+        "time": "08:30 UTC",
+        "home": "Bashundhara Kings",
+        "away": "Arambagh",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Bashundhara Kings 2-1 Arambagh",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Combo Winner : Bashundhara Kings and +1.5 goals"
+        }
+      },
+      {
+        "id": 1640237,
+        "league": "Federation Cup",
+        "time": "08:30 UTC",
+        "home": "PWD Sports Club",
+        "away": "Dhaka Wanderers",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "PWD Sports Club 2-1 Dhaka Wanderers",
+          "forebet": "1 (35%)",
+          "pitchPulse": "Double chance : PWD Sports Club or draw"
+        }
+      },
+      {
+        "id": 1648047,
+        "league": "Coppa Italia Primavera",
+        "time": "09:30 UTC",
+        "home": "Lecce U20",
+        "away": "Cagliari U20",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Lecce U20 2-1 Cagliari U20",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Cagliari U20 and +2.5 goals"
+        }
+      },
+      {
+        "id": 1605143,
+        "league": "First League",
+        "time": "10:00 UTC",
+        "home": "BKMA II",
+        "away": "Ararat-Armenia II",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "BKMA II 2-1 Ararat-Armenia II",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : BKMA II or draw"
+        }
+      },
+      {
+        "id": 1629991,
+        "league": "AFC Champions League Elite",
+        "time": "10:00 UTC",
+        "home": "Kashiwa Reysol",
+        "away": "C\u00f4ng An Nh\u00e2n D\u00e2n",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Kashiwa Reysol 2-1 C\u00f4ng An Nh\u00e2n D\u00e2n",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Double chance : Kashiwa Reysol or draw"
         }
       }
     ],
-    "2026-12-01": [],
-    "2026-12-02": []
+    "2026-12-02": [],
+    "2026-12-03": []
   }
 }
