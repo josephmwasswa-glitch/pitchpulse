@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T03:13:16.981479+00:00",
+  "updated_at": "2026-12-02T03:21:35.543257+00:00",
   "fixtures_by_date": {
-    "2026-12-01": [
+    "2026-12-02": [
       {
-        "id": 1650867,
-        "league": "Friendlies Women",
-        "time": "07:00 UTC",
-        "home": "Thailand W",
-        "away": "Malawi W",
+        "id": 1639114,
+        "league": "PFL",
+        "time": "08:00 UTC",
+        "home": "Manila Digger",
+        "away": "Mendiola",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,36 +16,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Thailand W 2-1 Malawi W",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Winner : Thailand W"
-        }
-      },
-      {
-        "id": 1635025,
-        "league": "V.League 2",
-        "time": "08:30 UTC",
-        "home": "B\u00f3ng \u0111\u00e1 Hu\u1ebf",
-        "away": "Pho Hien",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "B\u00f3ng \u0111\u00e1 Hu\u1ebf 2-1 Pho Hien",
+          "sportsMole": "Manila Digger 2-1 Mendiola",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Pho Hien"
+          "pitchPulse": "Double chance : Manila Digger or draw"
         }
       },
       {
-        "id": 1635026,
-        "league": "V.League 2",
+        "id": 1648394,
+        "league": "League Cup Indonesia",
         "time": "08:30 UTC",
-        "home": "Long An",
-        "away": "Lam Dong",
+        "home": "PSIM Yogyakarta",
+        "away": "Persikad Depok FC",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -54,74 +35,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Long An 2-1 Lam Dong",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Double chance : Long An or draw and -3.5 goals"
-        }
-      },
-      {
-        "id": 1640235,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "Bangladesh Police",
-        "away": "Mohammedan Dhaka",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Bangladesh Police 2-1 Mohammedan Dhaka",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Mohammedan Dhaka"
-        }
-      },
-      {
-        "id": 1640236,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "Bashundhara Kings",
-        "away": "Arambagh",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Bashundhara Kings 2-1 Arambagh",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : Bashundhara Kings and +1.5 goals"
-        }
-      },
-      {
-        "id": 1640237,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "PWD Sports Club",
-        "away": "Dhaka Wanderers",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "PWD Sports Club 2-1 Dhaka Wanderers",
+          "sportsMole": "PSIM Yogyakarta 2-1 Persikad Depok FC",
           "forebet": "1 (35%)",
-          "pitchPulse": "Double chance : PWD Sports Club or draw"
+          "pitchPulse": "Combo Double chance : PSIM Yogyakarta or draw and +2.5 goals"
         }
       },
       {
-        "id": 1648047,
-        "league": "Coppa Italia Primavera",
-        "time": "09:30 UTC",
-        "home": "Lecce U20",
-        "away": "Cagliari U20",
+        "id": 1653465,
+        "league": "Friendlies Women",
+        "time": "08:30 UTC",
+        "home": "Bhutan W",
+        "away": "Indonesia W",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -130,17 +54,36 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Lecce U20 2-1 Cagliari U20",
+          "sportsMole": "Bhutan W 2-1 Indonesia W",
+          "forebet": "1 (35%)",
+          "pitchPulse": "Combo Winner : Bhutan W and +1.5 goals"
+        }
+      },
+      {
+        "id": 1645470,
+        "league": "Friendlies Women",
+        "time": "08:35 UTC",
+        "home": "Australia W",
+        "away": "Colombia W",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Australia W 2-1 Colombia W",
           "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Cagliari U20 and +2.5 goals"
+          "pitchPulse": "Winner : Australia W"
         }
       },
       {
-        "id": 1605143,
-        "league": "First League",
-        "time": "10:00 UTC",
-        "home": "BKMA II",
-        "away": "Ararat-Armenia II",
+        "id": 1620558,
+        "league": "Gamma Ethniki - Group 6",
+        "time": "09:00 UTC",
+        "home": "Levante",
+        "away": "Lefkimmi",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -149,17 +92,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "BKMA II 2-1 Ararat-Armenia II",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : BKMA II or draw"
+          "sportsMole": "Levante 2-1 Lefkimmi",
+          "forebet": "1 (35%)",
+          "pitchPulse": "Double chance : Levante or draw"
         }
       },
       {
-        "id": 1629991,
-        "league": "AFC Champions League Elite",
-        "time": "10:00 UTC",
-        "home": "Kashiwa Reysol",
-        "away": "C\u00f4ng An Nh\u00e2n D\u00e2n",
+        "id": 1623532,
+        "league": "Liga 1 Feminin",
+        "time": "09:00 UTC",
+        "home": "Vasas Femina W",
+        "away": "Csikszereda MC W",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -168,13 +111,70 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Kashiwa Reysol 2-1 C\u00f4ng An Nh\u00e2n D\u00e2n",
+          "sportsMole": "Vasas Femina W 2-1 Csikszereda MC W",
           "forebet": "1 (50%)",
-          "pitchPulse": "Double chance : Kashiwa Reysol or draw"
+          "pitchPulse": "Combo Winner : Csikszereda MC W and +2.5 goals"
+        }
+      },
+      {
+        "id": 1648390,
+        "league": "League Cup Indonesia",
+        "time": "09:00 UTC",
+        "home": "PSGC Ciamis",
+        "away": "Garudayaksa",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "PSGC Ciamis 2-1 Garudayaksa",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Combo Winner : Garudayaksa and +1.5 goals"
+        }
+      },
+      {
+        "id": 1648391,
+        "league": "League Cup Indonesia",
+        "time": "09:00 UTC",
+        "home": "Persipura Jayapura",
+        "away": "Dejan",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Persipura Jayapura 2-1 Dejan",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Winner : Persipura Jayapura"
+        }
+      },
+      {
+        "id": 1639111,
+        "league": "PFL",
+        "time": "09:45 UTC",
+        "home": "Azkals",
+        "away": "Dynamic Herb Cebu",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Azkals 2-1 Dynamic Herb Cebu",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Winner : Dynamic Herb Cebu and +1.5 goals"
         }
       }
     ],
-    "2026-12-02": [],
-    "2026-12-03": []
+    "2026-12-03": [],
+    "2026-12-04": []
   }
 }
