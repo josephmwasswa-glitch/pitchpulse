@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T03:35:06.423316+00:00",
+  "updated_at": "2026-12-04T03:02:01.743975+00:00",
   "fixtures_by_date": {
-    "2026-12-03": [
+    "2026-12-04": [
       {
-        "id": 1516207,
-        "league": "Super League",
-        "time": "09:00 UTC",
-        "home": "Pakhtakor",
-        "away": "Sogdiana",
+        "id": 1653453,
+        "league": "Liga MX",
+        "time": "03:00 UTC",
+        "home": "Monterrey",
+        "away": "Guadalajara Chivas",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,17 +16,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Pakhtakor 2-1 Sogdiana",
+          "sportsMole": "Monterrey 2-1 Guadalajara Chivas",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Pakhtakor or draw"
+          "pitchPulse": "Double chance : draw or Guadalajara Chivas"
         }
       },
       {
-        "id": 1634852,
-        "league": "National League",
-        "time": "09:00 UTC",
-        "home": "I.S.P.E",
-        "away": "Shan United",
+        "id": 1647631,
+        "league": "Friendlies Women",
+        "time": "04:00 UTC",
+        "home": "New Zealand W",
+        "away": "Philippines W",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -35,17 +35,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "I.S.P.E 2-1 Shan United",
+          "sportsMole": "New Zealand W 2-1 Philippines W",
           "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Shan United and +1.5 goals"
+          "pitchPulse": "Combo Double chance : New Zealand W or draw and -3.5 goals"
         }
       },
       {
-        "id": 1648397,
-        "league": "League Cup Indonesia",
-        "time": "09:00 UTC",
-        "home": "Sumsel United",
-        "away": "PSMS Medan",
+        "id": 1650870,
+        "league": "Friendlies Women",
+        "time": "07:00 UTC",
+        "home": "Albania W",
+        "away": "Thailand W",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -54,74 +54,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Sumsel United 2-1 PSMS Medan",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Double chance : draw or PSMS Medan and +1.5 goals"
-        }
-      },
-      {
-        "id": 1648398,
-        "league": "League Cup Indonesia",
-        "time": "09:00 UTC",
-        "home": "PSBS Biak Numfor",
-        "away": "Tornado Pekanbaru",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "PSBS Biak Numfor 2-1 Tornado Pekanbaru",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : Tornado Pekanbaru and +2.5 goals"
-        }
-      },
-      {
-        "id": 1507513,
-        "league": "Liga 3",
-        "time": "09:30 UTC",
-        "home": "WIT Georgia",
-        "away": "Betlemi",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "WIT Georgia 2-1 Betlemi",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : WIT Georgia and +1.5 goals"
-        }
-      },
-      {
-        "id": 1581906,
-        "league": "Persha Liga",
-        "time": "10:00 UTC",
-        "home": "Chernihiv",
-        "away": "Inhulets",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Chernihiv 2-1 Inhulets",
+          "sportsMole": "Albania W 2-1 Thailand W",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Inhulets"
+          "pitchPulse": "Combo Double chance : draw or Thailand W and +1.5 goals"
         }
       },
       {
-        "id": 1630421,
-        "league": "AFC Champions League Two",
-        "time": "10:00 UTC",
-        "home": "Adelaide United",
-        "away": "BG Pathum United",
+        "id": 1650729,
+        "league": "Liga Nusantara",
+        "time": "08:00 UTC",
+        "home": "Persibangga Purbalingga",
+        "away": "Persika Karanganyar",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -130,17 +73,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Adelaide United 2-1 BG Pathum United",
+          "sportsMole": "Persibangga Purbalingga 2-1 Persika Karanganyar",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Adelaide United or draw"
+          "pitchPulse": "Double chance : draw or Persika Karanganyar"
         }
       },
       {
-        "id": 1630422,
-        "league": "AFC Champions League Two",
-        "time": "10:00 UTC",
-        "home": "Home United",
-        "away": "Wofoo Tai Po",
+        "id": 1622853,
+        "league": "Liga 1",
+        "time": "08:30 UTC",
+        "home": "Bali United",
+        "away": "PSM Makassar",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -149,17 +92,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Home United 2-1 Wofoo Tai Po",
+          "sportsMole": "Bali United 2-1 PSM Makassar",
           "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : Home United and +1.5 goals"
+          "pitchPulse": "Winner : Bali United"
         }
       },
       {
-        "id": 1630423,
-        "league": "AFC Champions League Two",
-        "time": "10:00 UTC",
-        "home": "Machida Zelvia",
-        "away": "Tampines Rovers",
+        "id": 1622854,
+        "league": "Liga 1",
+        "time": "08:30 UTC",
+        "home": "Persik Kediri",
+        "away": "Isenmulang Kalteng",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -168,13 +111,70 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Machida Zelvia 2-1 Tampines Rovers",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Winner : Machida Zelvia"
+          "sportsMole": "Persik Kediri 2-1 Isenmulang Kalteng",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Isenmulang Kalteng"
+        }
+      },
+      {
+        "id": 1640131,
+        "league": "Premier League",
+        "time": "08:30 UTC",
+        "home": "Mohammedan Dhaka",
+        "away": "Bangladesh Police",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Mohammedan Dhaka 2-1 Bangladesh Police",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : Mohammedan Dhaka or draw"
+        }
+      },
+      {
+        "id": 1650724,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Pekanbaru",
+        "away": "Persekat",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Pekanbaru 2-1 Persekat",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Winner : Pekanbaru"
+        }
+      },
+      {
+        "id": 1650725,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Persibo",
+        "away": "Persiba Bantul",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Persibo 2-1 Persiba Bantul",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Persiba Bantul and -3.5 goals"
         }
       }
     ],
-    "2026-12-04": [],
-    "2026-12-05": []
+    "2026-12-05": [],
+    "2026-12-06": []
   }
 }
