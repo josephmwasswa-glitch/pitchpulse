@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T02:14:15.667482+00:00",
+  "updated_at": "2026-12-07T02:20:31.182068+00:00",
   "fixtures_by_date": {
-    "2026-12-06": [
+    "2026-12-07": [
       {
-        "id": 1645289,
-        "league": "Eerste Divisie",
-        "time": "00:00 UTC",
-        "home": "Coronie Boys",
-        "away": "Notch",
+        "id": 1637733,
+        "league": "Liga 2",
+        "time": "08:30 UTC",
+        "home": "Persiku Kudus",
+        "away": "Sumsel United",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,17 +16,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Coronie Boys 2-1 Notch",
+          "sportsMole": "Persiku Kudus 2-1 Sumsel United",
           "forebet": "1 (50%)",
-          "pitchPulse": "Winner : Notch"
+          "pitchPulse": "Double chance : draw or Sumsel United"
         }
       },
       {
-        "id": 1647140,
-        "league": "Division di Honor",
-        "time": "00:30 UTC",
-        "home": "Sporting",
-        "away": "RCA",
+        "id": 1637738,
+        "league": "Liga 2",
+        "time": "08:30 UTC",
+        "home": "RANS Nusantara",
+        "away": "Barito Putera",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -35,17 +35,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Sporting 2-1 RCA",
+          "sportsMole": "RANS Nusantara 2-1 Barito Putera",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Sporting or draw"
+          "pitchPulse": "Double chance : draw or Barito Putera"
         }
       },
       {
-        "id": 1639069,
-        "league": "National League - National",
-        "time": "01:00 UTC",
-        "home": "Miramar",
-        "away": "Wellington Phoenix II",
+        "id": 1634875,
+        "league": "National League",
+        "time": "09:00 UTC",
+        "home": "Dagon",
+        "away": "GFA",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -54,17 +54,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Miramar 2-1 Wellington Phoenix II",
+          "sportsMole": "Dagon 2-1 GFA",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Miramar or draw"
+          "pitchPulse": "Double chance : Dagon or draw"
         }
       },
       {
-        "id": 1653455,
-        "league": "Liga MX",
-        "time": "03:00 UTC",
-        "home": "Cruz Azul",
-        "away": "Toluca",
+        "id": 1634876,
+        "league": "National League",
+        "time": "09:00 UTC",
+        "home": "Yangon Royals",
+        "away": "I.S.P.E",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -73,17 +73,93 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Cruz Azul 2-1 Toluca",
+          "sportsMole": "Yangon Royals 2-1 I.S.P.E",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : Yangon Royals or draw and +1.5 goals"
+        }
+      },
+      {
+        "id": 1591109,
+        "league": "3. Lig - Group 3",
+        "time": "10:00 UTC",
+        "home": "Karak\u00f6pr\u00fc Belediyespor",
+        "away": "Talasg\u00fcc\u00fc Belediyespor",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Karak\u00f6pr\u00fc Belediyespor 2-1 Talasg\u00fcc\u00fc Belediyespor",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Talasg\u00fcc\u00fc Belediyespor"
+        }
+      },
+      {
+        "id": 1601945,
+        "league": "Premyer Liqa",
+        "time": "10:30 UTC",
+        "home": "Araz",
+        "away": "Qarabag",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Araz 2-1 Qarabag",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Qarabag and -3.5 goals"
+        }
+      },
+      {
+        "id": 1551508,
+        "league": "First League",
+        "time": "11:00 UTC",
+        "home": "Shk\u00ebndija Hara\u00e7in\u00eb",
+        "away": "Vardar Skopje",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Shk\u00ebndija Hara\u00e7in\u00eb 2-1 Vardar Skopje",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Vardar Skopje and -3.5 goals"
+        }
+      },
+      {
+        "id": 1565547,
+        "league": "Premier League",
+        "time": "11:00 UTC",
+        "home": "Zorya Luhansk",
+        "away": "Kudrivka",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Zorya Luhansk 2-1 Kudrivka",
           "forebet": "1 (35%)",
-          "pitchPulse": "Double chance : Cruz Azul or draw"
+          "pitchPulse": "Double chance : Zorya Luhansk or draw"
         }
       },
       {
-        "id": 1555846,
-        "league": "J3 League",
-        "time": "04:00 UTC",
-        "home": "Parceiro Nagano",
-        "away": "Kanazawa",
+        "id": 1565552,
+        "league": "Premier League",
+        "time": "11:00 UTC",
+        "home": "Veres Rivne",
+        "away": "Livyi Bereh",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -92,203 +168,13 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Parceiro Nagano 2-1 Kanazawa",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Kanazawa and -3.5 goals"
-        }
-      },
-      {
-        "id": 1606802,
-        "league": "J2 League",
-        "time": "04:00 UTC",
-        "home": "Montedio Yamagata",
-        "away": "Iwaki",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Montedio Yamagata 2-1 Iwaki",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Iwaki"
-        }
-      },
-      {
-        "id": 1555841,
-        "league": "J3 League",
-        "time": "05:00 UTC",
-        "home": "Ehime FC",
-        "away": "FC Ryukyu",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Ehime FC 2-1 FC Ryukyu",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Ehime FC or draw"
-        }
-      },
-      {
-        "id": 1555842,
-        "league": "J3 League",
-        "time": "05:00 UTC",
-        "home": "Gainare Tottori",
-        "away": "Kagoshima United",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Gainare Tottori 2-1 Kagoshima United",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Kagoshima United"
-        }
-      },
-      {
-        "id": 1555845,
-        "league": "J3 League",
-        "time": "05:00 UTC",
-        "home": "Kamatamare Sanuki",
-        "away": "Fukushima United",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Kamatamare Sanuki 2-1 Fukushima United",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Fukushima United"
-        }
-      },
-      {
-        "id": 1613128,
-        "league": "Tercera Divisi\u00f3n RFEF - Group 2",
-        "time": "11:15 UTC",
-        "home": "Astur",
-        "away": "Sporting Gij\u00f3n II",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Astur 2-1 Sporting Gij\u00f3n II",
+          "sportsMole": "Veres Rivne 2-1 Livyi Bereh",
           "forebet": "1 (50%)",
-          "pitchPulse": "Double chance : draw or Sporting Gij\u00f3n II"
-        }
-      },
-      {
-        "id": 1592759,
-        "league": "Oberliga - Niederrhein",
-        "time": "14:30 UTC",
-        "home": "Solingen-Wald",
-        "away": "Schonnebeck",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Solingen-Wald 2-1 Schonnebeck",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Combo Winner : Schonnebeck and +1.5 goals"
-        }
-      },
-      {
-        "id": 1614354,
-        "league": "Tercera Divisi\u00f3n RFEF - Group 6",
-        "time": "14:30 UTC",
-        "home": "H\u00e9rcules II",
-        "away": "Ontinyent 1931",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "H\u00e9rcules II 2-1 Ontinyent 1931",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : H\u00e9rcules II or draw"
-        }
-      },
-      {
-        "id": 1625034,
-        "league": "Serie D - Girone I",
-        "time": "14:30 UTC",
-        "home": "Enna",
-        "away": "Sambiase",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Enna 2-1 Sambiase",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Winner : Sambiase and +1.5 goals"
-        }
-      },
-      {
-        "id": 1625995,
-        "league": "Serie D - Girone H",
-        "time": "14:30 UTC",
-        "home": "Martina Franca",
-        "away": "Gravina",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Martina Franca 2-1 Gravina",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Martina Franca or draw"
-        }
-      },
-      {
-        "id": 1649672,
-        "league": "FA Cup",
-        "time": "14:30 UTC",
-        "home": "AFC Fylde",
-        "away": "Luton",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "AFC Fylde 2-1 Luton",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Winner : AFC Fylde"
+          "pitchPulse": "Double chance : draw or Livyi Bereh"
         }
       }
     ],
-    "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
   }
 }
