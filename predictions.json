@@ -1,13 +1,70 @@
 {
-  "updated_at": "2026-12-07T02:20:31.182068+00:00",
+  "updated_at": "2026-12-08T02:23:07.146488+00:00",
   "fixtures_by_date": {
-    "2026-12-07": [
+    "2026-12-08": [
       {
-        "id": 1637733,
+        "id": 1647142,
+        "league": "Division di Honor",
+        "time": "00:30 UTC",
+        "home": "La Fama",
+        "away": "Britannia",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "La Fama 2-1 Britannia",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Britannia and +1.5 goals"
+        }
+      },
+      {
+        "id": 1650739,
+        "league": "Liga Nusantara",
+        "time": "08:00 UTC",
+        "home": "Pesinga Ngawi",
+        "away": "Persegres Gresik United",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Pesinga Ngawi 2-1 Persegres Gresik United",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Combo Double chance : draw or Persegres Gresik United and -3.5 goals"
+        }
+      },
+      {
+        "id": 1622862,
+        "league": "Liga 1",
+        "time": "08:30 UTC",
+        "home": "PSM Makassar",
+        "away": "Persik Kediri",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "PSM Makassar 2-1 Persik Kediri",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : PSM Makassar or draw"
+        }
+      },
+      {
+        "id": 1637740,
         "league": "Liga 2",
         "time": "08:30 UTC",
-        "home": "Persiku Kudus",
-        "away": "Sumsel United",
+        "home": "Persiba Balikpapan",
+        "away": "Persis Solo",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,17 +73,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Persiku Kudus 2-1 Sumsel United",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Double chance : draw or Sumsel United"
+          "sportsMole": "Persiba Balikpapan 2-1 Persis Solo",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : Persiba Balikpapan or draw"
         }
       },
       {
-        "id": 1637738,
-        "league": "Liga 2",
+        "id": 1640238,
+        "league": "Federation Cup",
         "time": "08:30 UTC",
-        "home": "RANS Nusantara",
-        "away": "Barito Putera",
+        "home": "Brothers Union",
+        "away": "Abahani",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -35,131 +92,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "RANS Nusantara 2-1 Barito Putera",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Barito Putera"
-        }
-      },
-      {
-        "id": 1634875,
-        "league": "National League",
-        "time": "09:00 UTC",
-        "home": "Dagon",
-        "away": "GFA",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Dagon 2-1 GFA",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Dagon or draw"
-        }
-      },
-      {
-        "id": 1634876,
-        "league": "National League",
-        "time": "09:00 UTC",
-        "home": "Yangon Royals",
-        "away": "I.S.P.E",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Yangon Royals 2-1 I.S.P.E",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : Yangon Royals or draw and +1.5 goals"
-        }
-      },
-      {
-        "id": 1591109,
-        "league": "3. Lig - Group 3",
-        "time": "10:00 UTC",
-        "home": "Karak\u00f6pr\u00fc Belediyespor",
-        "away": "Talasg\u00fcc\u00fc Belediyespor",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Karak\u00f6pr\u00fc Belediyespor 2-1 Talasg\u00fcc\u00fc Belediyespor",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Talasg\u00fcc\u00fc Belediyespor"
-        }
-      },
-      {
-        "id": 1601945,
-        "league": "Premyer Liqa",
-        "time": "10:30 UTC",
-        "home": "Araz",
-        "away": "Qarabag",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Araz 2-1 Qarabag",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Qarabag and -3.5 goals"
-        }
-      },
-      {
-        "id": 1551508,
-        "league": "First League",
-        "time": "11:00 UTC",
-        "home": "Shk\u00ebndija Hara\u00e7in\u00eb",
-        "away": "Vardar Skopje",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Shk\u00ebndija Hara\u00e7in\u00eb 2-1 Vardar Skopje",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Vardar Skopje and -3.5 goals"
-        }
-      },
-      {
-        "id": 1565547,
-        "league": "Premier League",
-        "time": "11:00 UTC",
-        "home": "Zorya Luhansk",
-        "away": "Kudrivka",
-        "tip": "Under 2.5 Goals",
-        "odds": "1.70",
-        "confidence": 65,
-        "category": "1X2",
-        "vip": true,
-        "consensusCount": 4,
-        "sources": {
-          "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Zorya Luhansk 2-1 Kudrivka",
+          "sportsMole": "Brothers Union 2-1 Abahani",
           "forebet": "1 (35%)",
-          "pitchPulse": "Double chance : Zorya Luhansk or draw"
+          "pitchPulse": "Combo Double chance : Brothers Union or draw and -3.5 goals"
         }
       },
       {
-        "id": 1565552,
-        "league": "Premier League",
-        "time": "11:00 UTC",
-        "home": "Veres Rivne",
-        "away": "Livyi Bereh",
+        "id": 1640239,
+        "league": "Federation Cup",
+        "time": "08:30 UTC",
+        "home": "Fakirerpool",
+        "away": "Rahmatgonj MFS",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -168,13 +111,70 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Veres Rivne 2-1 Livyi Bereh",
-          "forebet": "1 (50%)",
-          "pitchPulse": "Double chance : draw or Livyi Bereh"
+          "sportsMole": "Fakirerpool 2-1 Rahmatgonj MFS",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Rahmatgonj MFS"
+        }
+      },
+      {
+        "id": 1640240,
+        "league": "Federation Cup",
+        "time": "08:30 UTC",
+        "home": "Chattogram",
+        "away": "Fortis",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Chattogram 2-1 Fortis",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Fortis"
+        }
+      },
+      {
+        "id": 1650734,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Batavia",
+        "away": "Persekat",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Batavia 2-1 Persekat",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : Batavia or draw"
+        }
+      },
+      {
+        "id": 1650735,
+        "league": "Liga Nusantara",
+        "time": "08:30 UTC",
+        "home": "Nusantara United",
+        "away": "Persikota Tangerang",
+        "tip": "Under 2.5 Goals",
+        "odds": "1.70",
+        "confidence": 65,
+        "category": "1X2",
+        "vip": true,
+        "consensusCount": 4,
+        "sources": {
+          "soccerVista": "1 (Over 2.5)",
+          "sportsMole": "Nusantara United 2-1 Persikota Tangerang",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : Nusantara United or draw"
         }
       }
     ],
-    "2026-12-08": [],
-    "2026-12-09": []
+    "2026-12-09": [],
+    "2026-12-10": []
   }
 }
