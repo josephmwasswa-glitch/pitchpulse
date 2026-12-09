@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T02:23:07.146488+00:00",
+  "updated_at": "2026-12-09T12:35:09.546465+00:00",
   "fixtures_by_date": {
-    "2026-12-08": [
+    "2026-12-09": [
       {
-        "id": 1647142,
-        "league": "Division di Honor",
-        "time": "00:30 UTC",
-        "home": "La Fama",
-        "away": "Britannia",
+        "id": 1654453,
+        "league": "Super League",
+        "time": "10:00 UTC",
+        "home": "Spitfire FC",
+        "away": "Kisumu All Stars",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -16,17 +16,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "La Fama 2-1 Britannia",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Britannia and +1.5 goals"
+          "sportsMole": "Spitfire FC 2-1 Kisumu All Stars",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Winner : Kisumu All Stars"
         }
       },
       {
-        "id": 1650739,
-        "league": "Liga Nusantara",
-        "time": "08:00 UTC",
-        "home": "Pesinga Ngawi",
-        "away": "Persegres Gresik United",
+        "id": 1634466,
+        "league": "Division 2",
+        "time": "11:50 UTC",
+        "home": "Al Sahel",
+        "away": "Baish",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -35,17 +35,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Pesinga Ngawi 2-1 Persegres Gresik United",
+          "sportsMole": "Al Sahel 2-1 Baish",
           "forebet": "1 (45%)",
-          "pitchPulse": "Combo Double chance : draw or Persegres Gresik United and -3.5 goals"
+          "pitchPulse": "Combo Double chance : Al Sahel or draw and -3.5 goals"
         }
       },
       {
-        "id": 1622862,
-        "league": "Liga 1",
-        "time": "08:30 UTC",
-        "home": "PSM Makassar",
-        "away": "Persik Kediri",
+        "id": 1634467,
+        "league": "Division 2",
+        "time": "11:50 UTC",
+        "home": "Mudhar Club",
+        "away": "Al Taraji",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -54,17 +54,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "PSM Makassar 2-1 Persik Kediri",
+          "sportsMole": "Mudhar Club 2-1 Al Taraji",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : PSM Makassar or draw"
+          "pitchPulse": "Double chance : Mudhar Club or draw"
         }
       },
       {
-        "id": 1637740,
-        "league": "Liga 2",
-        "time": "08:30 UTC",
-        "home": "Persiba Balikpapan",
-        "away": "Persis Solo",
+        "id": 1634468,
+        "league": "Division 2",
+        "time": "11:55 UTC",
+        "home": "Al Nairyah",
+        "away": "Al Baten",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -73,17 +73,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Persiba Balikpapan 2-1 Persis Solo",
+          "sportsMole": "Al Nairyah 2-1 Al Baten",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Persiba Balikpapan or draw"
+          "pitchPulse": "Double chance : Al Nairyah or draw"
         }
       },
       {
-        "id": 1640238,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "Brothers Union",
-        "away": "Abahani",
+        "id": 1626939,
+        "league": "Third League - Northeast",
+        "time": "12:00 UTC",
+        "home": "Ustrem Donchevo",
+        "away": "Cherno more II",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -92,17 +92,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Brothers Union 2-1 Abahani",
-          "forebet": "1 (35%)",
-          "pitchPulse": "Combo Double chance : Brothers Union or draw and -3.5 goals"
+          "sportsMole": "Ustrem Donchevo 2-1 Cherno more II",
+          "forebet": "1 (45%)",
+          "pitchPulse": "Double chance : draw or Cherno more II"
         }
       },
       {
-        "id": 1640239,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "Fakirerpool",
-        "away": "Rahmatgonj MFS",
+        "id": 1626940,
+        "league": "Third League - Northeast",
+        "time": "12:00 UTC",
+        "home": "Benkovski Isperih",
+        "away": "Riltzi",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -111,17 +111,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Fakirerpool 2-1 Rahmatgonj MFS",
-          "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Rahmatgonj MFS"
+          "sportsMole": "Benkovski Isperih 2-1 Riltzi",
+          "forebet": "1 (50%)",
+          "pitchPulse": "Winner : Benkovski Isperih"
         }
       },
       {
-        "id": 1640240,
-        "league": "Federation Cup",
-        "time": "08:30 UTC",
-        "home": "Chattogram",
-        "away": "Fortis",
+        "id": 1646238,
+        "league": "Ligue 1",
+        "time": "12:00 UTC",
+        "home": "FC Renaissance",
+        "away": "Novakin",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -130,17 +130,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Chattogram 2-1 Fortis",
+          "sportsMole": "FC Renaissance 2-1 Novakin",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : draw or Fortis"
+          "pitchPulse": "Winner : FC Renaissance"
         }
       },
       {
-        "id": 1650734,
-        "league": "Liga Nusantara",
-        "time": "08:30 UTC",
-        "home": "Batavia",
-        "away": "Persekat",
+        "id": 1654456,
+        "league": "Super League",
+        "time": "12:00 UTC",
+        "home": "Nzoia Sugar",
+        "away": "Kibera Black Stars",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -149,17 +149,17 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Batavia 2-1 Persekat",
+          "sportsMole": "Nzoia Sugar 2-1 Kibera Black Stars",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Batavia or draw"
+          "pitchPulse": "Combo Double chance : Nzoia Sugar or draw and -3.5 goals"
         }
       },
       {
-        "id": 1650735,
-        "league": "Liga Nusantara",
-        "time": "08:30 UTC",
-        "home": "Nusantara United",
-        "away": "Persikota Tangerang",
+        "id": 1634469,
+        "league": "Division 2",
+        "time": "12:15 UTC",
+        "home": "Al Qwarah",
+        "away": "Afif",
         "tip": "Under 2.5 Goals",
         "odds": "1.70",
         "confidence": 65,
@@ -168,13 +168,13 @@
         "consensusCount": 4,
         "sources": {
           "soccerVista": "1 (Over 2.5)",
-          "sportsMole": "Nusantara United 2-1 Persikota Tangerang",
+          "sportsMole": "Al Qwarah 2-1 Afif",
           "forebet": "1 (45%)",
-          "pitchPulse": "Double chance : Nusantara United or draw"
+          "pitchPulse": "Winner : Al Qwarah"
         }
       }
     ],
-    "2026-12-09": [],
-    "2026-12-10": []
+    "2026-12-10": [],
+    "2026-12-11": []
   }
 }
